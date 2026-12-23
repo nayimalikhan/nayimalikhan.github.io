@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nayim Ali Khan - Personal Portfolio</title>
+    <!-- Cache buster: 1755868400 -->
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css?v=1759424441">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <!-- Logo/Name -->
+            <div class="nav-brand">
+                <a href="#home">The Portfolio</a>
+            </div>
+            
+            <!-- Navigation Links -->
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#activities" class="nav-link">Activities</a></li>
+                <li><a href="#scores" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <!-- Dark Mode Toggle and Mobile Menu -->
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero/Landing Section -->
+    <section id="home" class="hero-section">
+        <!-- Animated Background -->
+        <div class="hero-background">
+            <canvas id="particles-canvas" class="particles-canvas"></canvas>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <!-- Animated greeting text -->
+                <div class="greeting-text">
+                    <span class="greeting-hello">Hello, I'm</span>
+                </div>
+                
+                <!-- Main name -->
+                <h1 class="hero-name">Nayim Ali Khan</h1>
+                
+                
+                <!-- Short bio -->
+                <p class="hero-bio">
+                    Bridging analytics, data science, and business through first principles to create solutions that move the needle
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-secondary">View My Work</a>
+                </div>
+                
+                <!-- Humorous line -->
+                <p class="hero-subtitle">Probably overfitting this portfolio, but hoping it generalizes well</p>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator - moved to top right -->
+        <div class="scroll-indicator" data-aos="fade-in" data-aos-delay="1500">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <p>Scroll down</p>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            
+            <div class="about-content">
+                <!-- Profile Image -->
+                <div class="about-image" data-aos="fade-right" data-aos-delay="200">
+                    <div class="profile-circle">
+                        <!-- Actual profile image -->
+                        <img src="attached_assets/gg_1754337618809.jpg" alt="Nayim Ali Khan Profile Picture">
+                    </div>
+                </div>
+                
+                <!-- About Text -->
+                <div class="about-text" data-aos="fade-left" data-aos-delay="400">
+                    <p class="about-description">
+                        Data Scientist with 4+ years of experience applying analytics, machine learning, deep learning, experimentation, and stakeholder engagement to solve healthcare and business challenges. My work spans predictive modeling, time series analysis, probabilistic data enrichment, market sizing, and targeted marketing strategies—driving earlier rare-disease diagnosis, mapping physician networks, identifying key influencers, and delivering measurable commercial impact for global life sciences clients.
+                    </p>
+                    <p class="about-description">
+                        Beyond technical depth, I bring a systems-oriented, first-principles mindset: breaking problems down to their essentials and reconstructing them into grounded frameworks that guide action. I have a proven track record of delivering solutions that align technical innovation with business objectives to create commercial and clinical impact.
+                    </p>
+                    
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Work Experience</h2>
+            
+            <div class="experience-grid">
+                <!-- Experience Card 1 -->
+                <div class="experience-card" data-aos="fade-up" data-aos-delay="200" onclick="openJobModal('job1')">
+                    <div class="card-header">
+                        <div class="company-icon company-logo">
+                            <img src="attached_assets/Definitive Healthcare Logo_1755871172336.png" alt="Definitive Healthcare" />
+                        </div>
+                        <div class="job-info">
+                            <h3 class="job-title">Senior Data Scientist</h3>
+                            <h4 class="company-name">Definitive Healthcare</h4>
+                            <p class="job-duration">Aug 2024 - Present</p>
+                        </div>
+                    </div>
+                    <ul class="job-responsibilities">
+                        <li>Led a data enrichment initiative integrating two vendor datasets on anonymized IDs, resulting in a 30% increase in data fill rate</li>
+                        <li>Built a GenAI-powered pipeline analysing 25K+ patient forum posts (Reddit, Inspire) using GPT-3.5 to generate insights that informed the client's patient engagement strategy</li>
+                        <li>Developed a mentoring framework for junior team members to track progress in technical and business skills</li>
+                    </ul>
+                </div>
+                
+                <!-- Experience Card 2 -->
+                <div class="experience-card" data-aos="fade-up" data-aos-delay="400" onclick="openJobModal('job2')">
+                    <div class="card-header">
+                        <div class="company-icon company-logo">
+                            <img src="attached_assets/Definitive Healthcare Logo_1755871172336.png" alt="Definitive Healthcare" />
+                        </div>
+                        <div class="job-info">
+                            <h3 class="job-title">Data Scientist</h3>
+                            <h4 class="company-name">Definitive Healthcare</h4>
+                            <p class="job-duration">Jul 2023 - Jul 2024</p>
+                        </div>
+                    </div>
+                    <ul class="job-responsibilities">
+                        <li>Developed a patient predictive model for a rare disease orphan drug client, resulting in 50% diagnosis among highly predicted patients within six months, projecting a 60% market share increase</li>
+                        <li>Designed a multimodal predictive model by integrating image-based features with structured patient attributes using TensorFlow CNNs, expanding predictive accuracy for a new disease area</li>
+                        <li>Parameterized and formalized the modeling methodology into an adaptive framework, enabling scalability across disease areas and serving as the basis for successful pitches that secured additional client projects</li>
+                    </ul>
+                </div>
+                
+                <!-- Experience Card 3 -->
+                <div class="experience-card" data-aos="fade-up" data-aos-delay="600" onclick="openJobModal('job3')">
+                    <div class="card-header">
+                        <div class="company-icon company-logo">
+                            <img src="attached_assets/Definitive Healthcare Logo_1755871172336.png" alt="Definitive Healthcare" />
+                        </div>
+                        <div class="job-info">
+                            <h3 class="job-title">Data Science Analyst</h3>
+                            <h4 class="company-name">Definitive Healthcare</h4>
+                            <p class="job-duration">Jul 2022 - Jun 2023</p>
+                        </div>
+                    </div>
+                    <ul class="job-responsibilities">
+                        <li>Designed a physician segmentation strategy to optimize resource allocation in marketing, achieving a projected 12% market share increase and 10% reduction in marketing costs</li>
+                        <li>Built and automated COVID-19 dashboards providing biweekly updates to stakeholders on COVID-19 US market</li>
+                        <li>Identified a region of interest and proposed a territory-specific plan that improved market visibility and sales performance within two months</li>
+                    </ul>
+                </div>
+                
+                <!-- Experience Card 4 -->
+                <div class="experience-card" data-aos="fade-up" data-aos-delay="800" onclick="openJobModal('job4')">
+                    <div class="card-header">
+                        <div class="company-icon company-logo">
+                            <img src="attached_assets/IBM Logo_1755871297851.png" alt="IBM" />
+                        </div>
+                        <div class="job-info">
+                            <h3 class="job-title">Business Process Analyst</h3>
+                            <h4 class="company-name">IBM</h4>
+                            <p class="job-duration">Jun 2021 - Apr 2022</p>
+                        </div>
+                    </div>
+                    <ul class="job-responsibilities">
+                        <li>Transformed a 6-month manual inventory reconciliation (product expiry) process into an automated enhancement, reducing manual intervention by 50%+</li>
+                        <li>Contributed to migration of 4.2B+ records from legacy SAP ECC systems to SAP S/4HANA, ensuring zero data loss and full audit traceability</li>
+                    </ul>
+                </div>
+                
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Featured Projects</h2>
+            
+            <div class="projects-grid">
+                <!-- Project Card 1 - HCP Influence Network -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200" onclick="openProjectModal('project1')">
+
+                    <div class="project-content">
+                        <h3 class="project-title">HCP Influence Network</h3>
+                        <p class="project-description">Network-based influence modeling using PageRank and community detection to capture HCP prescribing behavior through referral dynamics</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">NetworkX</span>
+                            <span class="tech-tag">Graph Analytics</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project Card 2 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="400" onclick="openProjectModal('project2')">
+
+                    <div class="project-content">
+                        <h3 class="project-title">GenAI-Powered Patient Voice Intelligence Engine</h3>
+                        <p class="project-description">GenAI-driven pipeline processing 25K+ patient posts to extract structured sentiment, themes, and engagement drivers using LLM-assisted semantic understanding</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">GPT-3.5</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Sentiment Analysis</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project Card 3 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="600" onclick="openProjectModal('project3')">
+
+                    <div class="project-content">
+                        <h3 class="project-title">Rare Disease Patient Identification – PROS</h3>
+                        <p class="project-description">Dual-track ML approach combining supervised prediction with clustering to identify undiagnosed rare disease patients, achieving 50%+ diagnosis rate</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">XGBoost</span>
+                            <span class="tech-tag">Clustering</span>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Skills & Technologies</h2>
+            
+            <div class="skills-content">
+                <!-- Languages & Frameworks -->
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="category-title">
+                        <i class="fas fa-code"></i>
+                        Languages & Frameworks
+                    </h3>
+                    <div class="tools-grid">
+                        <div class="tool-tag">Python</div>
+                        <div class="tool-tag">SQL</div>
+                        <div class="tool-tag">PySpark</div>
+                        <div class="tool-tag">Pandas</div>
+                        <div class="tool-tag">NumPy</div>
+                        <div class="tool-tag">Scikit-learn</div>
+                        <div class="tool-tag">Statsmodels</div>
+                        <div class="tool-tag">TensorFlow</div>
+                        <div class="tool-tag">Keras</div>
+                        <div class="tool-tag">Matplotlib</div>
+                        <div class="tool-tag">Seaborn</div>
+                    </div>
+                </div>
+                
+                <!-- Modeling & Algorithms -->
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="category-title">
+                        <i class="fas fa-brain"></i>
+                        Modeling & Algorithms
+                    </h3>
+                    <div class="tools-grid">
+                        <div class="tool-tag">Classification & Regression</div>
+                        <div class="tool-tag">Tree-Based Ensembles (XGBoost, Random Forest)</div>
+                        <div class="tool-tag">Clustering & Segmentation (K-Means, BIRCH)</div>
+                        <div class="tool-tag">Neural Networks & CNNs</div>
+                        <div class="tool-tag">Time Series Forecasting</div>
+                        <div class="tool-tag">Causal & Uplift Modeling</div>
+                    </div>
+                </div>
+                
+                <!-- Analytical & Business -->
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="400">
+                    <h3 class="category-title">
+                        <i class="fas fa-chart-line"></i>
+                        Analytical & Business
+                    </h3>
+                    <div class="tools-grid">
+                        <div class="tool-tag">Casual Inference</div>
+                        <div class="tool-tag">Attribution Modeling</div>
+                        <div class="tool-tag">Segmentation & Persona Development</div>
+                        <div class="tool-tag">Commercial & Behavioral Analytics</div>
+                        <div class="tool-tag">Network Influence & Centrality</div>
+                        <div class="tool-tag">Experimental Experimentation</div>
+                        <div class="tool-tag">KPI Design & Performance</div>
+                    </div>
+                </div>
+                
+                <!-- Platforms & Tools -->
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="500">
+                    <h3 class="category-title">
+                        <i class="fas fa-tools"></i>
+                        Platforms & Tools
+                    </h3>
+                    <div class="tools-grid">
+                        <div class="tool-tag">AWS (SageMaker, Glue, Redshift)</div>
+                        <div class="tool-tag">Databricks</div>
+                        <div class="tool-tag">Snowflake</div>
+                        <div class="tool-tag">Jupyter Notebooks</div>
+                        <div class="tool-tag">Dataiku</div>
+                        <div class="tool-tag">Power BI</div>
+                        <div class="tool-tag">Git/GitHub</div>
+                    </div>
+                </div>
+                
+                <!-- Strategic Enablement -->
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="600">
+                    <h3 class="category-title">
+                        <i class="fas fa-lightbulb"></i>
+                        Strategic Enablement
+                    </h3>
+                    <div class="tools-grid">
+                        <div class="tool-tag">Strategic Problem Framing</div>
+                        <div class="tool-tag">First-Principles Systems Thinking</div>
+                        <div class="tool-tag">Analytical Decision-Making</div>
+                        <div class="tool-tag">Data Storytelling</div>
+                        <div class="tool-tag">Stakeholder Management</div>
+                        <div class="tool-tag">Cross-Functional Collaboration</div>
+                        <div class="tool-tag">Influence Without Authority</div>
+                        <div class="tool-tag">Mentoring & Team Enablement</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Co-Curricular Activities Section -->
+    <section id="activities" class="activities-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Co-curricular & Internships</h2>
+            
+            <div class="activities-grid">
+                <!-- Activity Card 1 -->
+                <div class="activity-card" data-aos="fade-up" data-aos-delay="200" onclick="openActivityModal('activity1')">
+                    <div class="activity-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="activity-title">College Ambassador, KrazyBee (RVCE)</h3>
+                    <p class="activity-summary">Promoted KrazyBee on campus; designed creative campaigns to drive student engagement and sign-ups.</p>
+                    <div class="activity-timeline">
+                        <span class="activity-year">Sept 2016 - Oct 2018</span>
+                    </div>
+                </div>
+                
+                <!-- Activity Card 2 -->
+                <div class="activity-card" data-aos="fade-up" data-aos-delay="300" onclick="openActivityModal('activity2')">
+                    <div class="activity-icon">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <h3 class="activity-title">Football Team, RVCE</h3>
+                    <p class="activity-summary">Vice-Captain and right-back for RVCE Football Team. Led the RVCE team to its first-ever VTU(Zonal) Finals appearance</p>
+                    <div class="activity-timeline">
+                        <span class="activity-year">Aug 2017 - May 2019</span>
+                    </div>
+                </div>
+                
+                <!-- Activity Card 3 -->
+                <div class="activity-card" data-aos="fade-up" data-aos-delay="400" onclick="openActivityModal('activity3')">
+                    <div class="activity-icon">
+                        <i class="fas fa-satellite-dish"></i>
+                    </div>
+                    <h3 class="activity-title">Research Intern, DARE(DRDO)</h3>
+                    <p class="activity-summary">Contributed to signal processing research in a defense-grade R&D setting. Gained hands-on exposure to radar systems and military-grade simulation tools.</p>
+                    <div class="activity-timeline">
+                        <span class="activity-year">Jan 2019 - Jun 2019</span>
+                    </div>
+                </div>
+                
+                <!-- Activity Card 4 -->
+                <div class="activity-card" data-aos="fade-up" data-aos-delay="500" onclick="openActivityModal('activity4')">
+                    <div class="activity-icon company-logo">
+                        <img src="attached_assets/Unacademy Logo_1755871378047.jpeg" alt="Unacademy" />
+                    </div>
+                    <h3 class="activity-title">Analytics Intern, Unacadamy</h3>
+                    <p class="activity-summary">Proposed and implemented a demand-based scheduling model that improved traffic and satisfaction for students and teachers.</p>
+                    <div class="activity-timeline">
+                        <span class="activity-year">Oct 2019 - Dec 2019</span>
+                    </div>
+                </div>
+                
+                <!-- Activity Card 5 -->
+                <div class="activity-card" data-aos="fade-up" data-aos-delay="600" onclick="openActivityModal('activity5')">
+                    <div class="activity-icon">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <h3 class="activity-title">Volunteer, CUPA</h3>
+                    <p class="activity-summary">Supported animal rescue, rehabilitation, and adoption initiatives, spreading awareness on responsible pet ownership.</p>
+                    <div class="activity-timeline">
+                        <span class="activity-year">Jan 2020 - Oct 2022</span>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Test Scores Section -->
+    <section id="scores" class="scores-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Achievements & Scores</h2>
+            
+            <div class="scores-grid" data-aos="fade-up" data-aos-delay="200">
+                <!-- Score Card 1 -->
+                <div class="score-card">
+                    <div class="score-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="test-name">GRE</h3>
+                    <p class="test-score">323 (Quant: 170/170)</p>
+                </div>
+                
+                <!-- Score Card 2 -->
+                <div class="score-card">
+                    <div class="score-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3 class="test-name">Engineering Design</h3>
+                    <p class="test-score">CBSE All India Topper</p>
+                </div>
+                
+                <!-- Score Card 3 -->
+                <div class="score-card">
+                    <div class="score-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="test-name">Best Employee</h3>
+                    <p class="test-score">Q2 2023, Q2 2024</p>
+                </div>
+                
+                <!-- Score Card 4 -->
+                <div class="score-card">
+                    <div class="score-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="test-name">Engineering Degree</h3>
+                    <p class="test-score">Electronics & Communication</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activity Modal -->
+    <div id="activity-modal" class="modal-overlay" onclick="closeActivityModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeActivityModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-header">
+                <div class="modal-icon" id="activity-modal-icon-container">
+                    <i id="modal-icon" class="fas fa-trophy"></i>
+                </div>
+                <h2 id="modal-title">Activity Title</h2>
+                <div class="modal-meta">
+                    <span id="modal-year" class="modal-year">2023</span>
+                    <span id="modal-category" class="modal-category">Competition</span>
+                </div>
+            </div>
+            
+            <div class="modal-body">
+                <div class="modal-description">
+                    <h3>Description</h3>
+                    <p id="modal-description">Detailed description will appear here...</p>
+                </div>
+                
+                <div class="modal-achievements">
+                    <h3>Key Achievements</h3>
+                    <ul id="modal-achievements">
+                        <li>Achievement 1</li>
+                        <li>Achievement 2</li>
+                        <li>Achievement 3</li>
+                    </ul>
+                </div>
+                
+                <div class="modal-skills">
+                    <h3>Skills Developed</h3>
+                    <div id="modal-skills" class="modal-skills-tags">
+                        <span class="skill-tag">Skill 1</span>
+                        <span class="skill-tag">Skill 2</span>
+                        <span class="skill-tag">Skill 3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Job Experience Modal -->
+    <div id="job-modal" class="modal-overlay" onclick="closeJobModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeJobModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-header">
+                <div class="modal-icon" id="job-modal-icon-container">
+                    <i id="job-modal-icon" class="fas fa-building"></i>
+                </div>
+                <h2 id="job-modal-title">Job Title</h2>
+                <h3 id="job-modal-company">Company Name</h3>
+                <div class="modal-meta">
+                    <span id="job-modal-duration" class="modal-year">Duration</span>
+                </div>
+            </div>
+            
+            <div class="modal-body">
+                <div class="modal-description">
+                    <h3>Role Overview</h3>
+                    <p id="job-modal-description">Detailed description will appear here...</p>
+                </div>
+                
+                <div class="modal-achievements">
+                    <h3>Key Responsibilities & Achievements</h3>
+                    <ul id="job-modal-achievements">
+                        <li>Achievement 1</li>
+                        <li>Achievement 2</li>
+                        <li>Achievement 3</li>
+                    </ul>
+                </div>
+                
+                <div class="modal-skills">
+                    <h3>Technologies & Skills</h3>
+                    <div id="job-modal-skills" class="modal-skills-tags">
+                        <span class="skill-tag">Skill 1</span>
+                        <span class="skill-tag">Skill 2</span>
+                        <span class="skill-tag">Skill 3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal-overlay" onclick="closeProjectModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeProjectModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i id="project-modal-icon" class="fas fa-code"></i>
+                </div>
+                <h2 id="project-modal-title">Project Title</h2>
+                <div class="modal-meta">
+                    <span id="project-modal-year" class="modal-year">2024</span>
+                    <span id="project-modal-category" class="modal-category">Data Science</span>
+                </div>
+            </div>
+            
+            <div class="modal-body">
+                <div class="modal-description">
+                    <h3>Project Overview</h3>
+                    <p id="project-modal-description">Detailed description will appear here...</p>
+                </div>
+                
+                <div class="modal-achievements">
+                    <h3>Key Features & Achievements</h3>
+                    <ul id="project-modal-achievements">
+                        <li>Feature 1</li>
+                        <li>Feature 2</li>
+                        <li>Feature 3</li>
+                    </ul>
+                </div>
+                
+                <div class="modal-skills">
+                    <h3>Technologies Used</h3>
+                    <div id="project-modal-skills" class="modal-skills-tags">
+                        <span class="skill-tag">Tech 1</span>
+                        <span class="skill-tag">Tech 2</span>
+                        <span class="skill-tag">Tech 3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+            
+            <div class="contact-content">
+                <!-- Contact Info -->
+                <div class="contact-info" data-aos="fade-up" data-aos-delay="200">
+                    <p>Reach out any time. I'd love to hear from you.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>nayimalikhan@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 7625030270</span>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/nayim-ali-k-223b53a1/" class="social-link" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Nayim Ali Khan. Portfolio v1.0</p>
+                <p>Handcrafted by a human, assisted by AI</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js?v=1767027977"></script>
+</body>
+</html>
