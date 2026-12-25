@@ -336,10 +336,10 @@ function initializeActivityModals() {
             roleImpact: "Worked alongside scientists and defense engineers on signal processing modules for radar and avionics. Developed a bidirectional hybrid coupler in 8-12 GHz plan with minimum energy loss for MiG Sukhoi Su-30MKI. Ran and build simulation models to test waveform stability and signal noise response under extreme operational conditions."
         },
         activity4: {
-            title: "Analytics Intern, Unacadamy",
+            title: "Analytics Intern, Unacademy",
             timeline: "Oct 2019 - Dec 2019",
             icon: "fas fa-chart-bar",
-            placeTitle: "Unacadamy",
+            placeTitle: "Unacademy",
             placeDescription: "India's one of the largest ed-tech platforms, offering live and recorded courses by educators across competitive exams and skills",
             roleImpact: "Started with the Operations team, where I identified recurring scheduling conflicts that forced students to choose between popular classes. I proposed a demand-based scheduling model that prioritized sessions by student engagement and tutor preference, replacing manual coordination with data-driven logic. I was moved to the Product team, where the system was automated. The new model resolved scheduling conflicts, improved traffic, and boosted satisfaction for both students and tutors."
         },
@@ -471,7 +471,7 @@ function initializeJobModals() {
                 "Automated data extraction with Selenium, used spaCy to structure unstructured text, and applied BERT-based thematic clustering to generate sentiment maps.",
                 "Developed a mentoring framework for junior team members to track progress in technical and business skills; assessed strengths and gaps, identified areas of improvement, and balanced delegation to support both upskilling and delivery needs."
             ],
-            skills: ["Python", "SQL", "XGBoost", "Clustering", "Statistical Algorithms", "Selenium", "SpaCy", "Applied LLM(GenAI)", "Behavorial Analytics", "Automation", "AWS (Glue, Redshift, SageMaker)", "Dataiku", "Team Management", "Leadership", "Stakeholder Management"]
+            skills: ["Python", "SQL", "XGBoost", "Clustering", "Statistical Algorithms", "Selenium", "SpaCy", "Applied LLM(GenAI)", "Behavioral Analytics", "Automation", "AWS (Glue, Redshift, SageMaker)", "Dataiku", "Team Management", "Leadership", "Stakeholder Management"]
         },
         job2: {
             title: "Data Scientist", 
@@ -486,7 +486,7 @@ function initializeJobModals() {
                 "Designed a multimodal predictive model by integrating image-based features with structured patient attributes using TensorFlow CNNs, expanding predictive accuracy for a new disease area",
                 "Parameterized and formalized the modeling methodology into an adaptive framework, enabling scalability across disease areas and serving as the basis for successful pitches that secured additional client projects"
             ],
-            skills: ["Python", "SQL", "XGBoost", "Clustering", "Statistical Algorithms", "Selenium", "SpaCy", "Applied LLM(GenAI)", "Behavorial Analytics", "Automation", "AWS (Glue, Redshift, SageMaker)", "Dataiku", "Team Management", "Leadership", "Stakeholder Management"]
+            skills: ["Python", "SQL", "XGBoost", "Clustering", "Statistical Algorithms", "Selenium", "SpaCy", "Applied LLM(GenAI)", "Behavioral Analytics", "Automation", "AWS (Glue, Redshift, SageMaker)", "Dataiku", "Team Management", "Leadership", "Stakeholder Management"]
         },
         job3: {
             title: "Data Science Analyst",

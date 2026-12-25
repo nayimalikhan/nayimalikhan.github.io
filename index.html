@@ -16,7 +16,7 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     
     <!-- Custom Styles -->
-    <link rel="stylesheet" href="styles.css?v=1759424441">
+    <link rel="stylesheet" href="styles.css?v=1766707200">
 </head>
 <body>
     <!-- Navigation -->
@@ -62,14 +62,9 @@
         
         <div class="hero-container">
             <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
-                <!-- Animated greeting text -->
-                <div class="greeting-text">
-                    <span class="greeting-hello">Hello, I'm</span>
-                </div>
-                
-                <!-- Main name -->
+                <p class="hero-greeting">Hello, I'm</p>
                 <h1 class="hero-name">Nayim Ali Khan</h1>
-                
+                <p class="hero-role">Senior Data Scientist, Definitive Healthcare</p>
                 
                 <!-- Short bio -->
                 <p class="hero-bio">
@@ -78,8 +73,8 @@
                 
                 <!-- CTA Buttons -->
                 <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                    <a href="#projects" class="btn btn-secondary">View My Work</a>
+                    <a href="#projects" class="btn btn-solid">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
                 </div>
                 
                 <!-- Humorous line -->
@@ -87,13 +82,10 @@
             </div>
         </div>
         
-        <!-- Scroll indicator - moved to top right -->
-        <div class="scroll-indicator" data-aos="fade-in" data-aos-delay="1500">
-            <div class="scroll-mouse">
-                <div class="scroll-wheel"></div>
-            </div>
-            <p>Scroll down</p>
-        </div>
+        <!-- Scroll indicator -->
+        <a href="#about" class="scroll-indicator" aria-label="Scroll down to About Me">
+            <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        </a>
     </section>
 
     <!-- About Me Section -->
@@ -130,83 +122,80 @@
         <div class="container">
             <h2 class="section-title" data-aos="fade-up">Work Experience</h2>
             
-            <div class="experience-grid">
-                <!-- Experience Card 1 -->
-                <div class="experience-card" data-aos="fade-up" data-aos-delay="200" onclick="openJobModal('job1')">
-                    <div class="card-header">
+            <div class="experience-timeline">
+                <article class="company" data-aos="fade-up">
+                    <header class="company-header">
                         <div class="company-icon company-logo">
-                            <img src="attached_assets/Definitive Healthcare Logo_1755871172336.png" alt="Definitive Healthcare" />
+                            <img src="attached_assets/Definitive Healthcare Logo_1755871172336.png" alt="" />
                         </div>
-                        <div class="job-info">
-                            <h3 class="job-title">Senior Data Scientist</h3>
-                            <h4 class="company-name">Definitive Healthcare</h4>
-                            <p class="job-duration">Aug 2024 - Present</p>
+                        <div>
+                            <h3 class="company-name">Definitive Healthcare</h3>
+                            <p class="job-duration">Jul 2022 - Present, promoted twice</p>
                         </div>
-                    </div>
-                    <ul class="job-responsibilities">
-                        <li>Led a data enrichment initiative integrating two vendor datasets on anonymized IDs, resulting in a 30% increase in data fill rate</li>
-                        <li>Built a GenAI-powered pipeline analysing 25K+ patient forum posts (Reddit, Inspire) using GPT-3.5 to generate insights that informed the client's patient engagement strategy</li>
-                        <li>Developed a mentoring framework for junior team members to track progress in technical and business skills</li>
-                    </ul>
-                </div>
-                
-                <!-- Experience Card 2 -->
-                <div class="experience-card" data-aos="fade-up" data-aos-delay="400" onclick="openJobModal('job2')">
-                    <div class="card-header">
+                    </header>
+                    <ol class="roles">
+                        <li class="role" onclick="openJobModal('job1')">
+                            <div class="role-heading">
+                                <h4 class="job-title">Senior Data Scientist</h4>
+                                <p class="job-duration">Aug 2024 - Present</p>
+                            </div>
+                            <ul class="job-responsibilities">
+                                <li>Led a data enrichment initiative integrating two vendor datasets on anonymized IDs, resulting in a <strong>30% increase in data fill rate</strong></li>
+                                <li>Built a GenAI-powered pipeline analysing <strong>25K+ patient forum posts</strong> (Reddit, Inspire) using GPT-3.5 to generate insights that informed the client's patient engagement strategy</li>
+                                <li>Developed a mentoring framework for junior team members to track progress in technical and business skills</li>
+                            </ul>
+                            <button type="button" class="role-more" aria-label="More about the Senior Data Scientist role">More details</button>
+                        </li>
+                        <li class="role" onclick="openJobModal('job2')">
+                            <div class="role-heading">
+                                <h4 class="job-title">Data Scientist</h4>
+                                <p class="job-duration">Jul 2023 - Jul 2024</p>
+                            </div>
+                            <ul class="job-responsibilities">
+                                <li>Developed a patient predictive model for a rare disease orphan drug client, resulting in <strong>50% diagnosis among highly predicted patients</strong> within six months, projecting a <strong>60% market share increase</strong></li>
+                                <li>Designed a multimodal predictive model by integrating image-based features with structured patient attributes using TensorFlow CNNs, expanding predictive accuracy for a new disease area</li>
+                                <li>Parameterized and formalized the modeling methodology into an adaptive framework, enabling scalability across disease areas and serving as the basis for successful pitches that secured additional client projects</li>
+                            </ul>
+                            <button type="button" class="role-more" aria-label="More about the Data Scientist role">More details</button>
+                        </li>
+                        <li class="role" onclick="openJobModal('job3')">
+                            <div class="role-heading">
+                                <h4 class="job-title">Data Science Analyst</h4>
+                                <p class="job-duration">Jul 2022 - Jun 2023</p>
+                            </div>
+                            <ul class="job-responsibilities">
+                                <li>Designed a physician segmentation strategy to optimize resource allocation in marketing, achieving a projected <strong>12% market share increase</strong> and <strong>10% reduction in marketing costs</strong></li>
+                                <li>Built and automated COVID-19 dashboards providing biweekly updates to stakeholders on COVID-19 US market</li>
+                                <li>Identified a region of interest and proposed a territory-specific plan that improved market visibility and sales performance within two months</li>
+                            </ul>
+                            <button type="button" class="role-more" aria-label="More about the Data Science Analyst role">More details</button>
+                        </li>
+                    </ol>
+                </article>
+                <article class="company" data-aos="fade-up">
+                    <header class="company-header">
                         <div class="company-icon company-logo">
-                            <img src="attached_assets/Definitive Healthcare Logo_1755871172336.png" alt="Definitive Healthcare" />
+                            <img src="attached_assets/IBM Logo_1755871297851.png" alt="" />
                         </div>
-                        <div class="job-info">
-                            <h3 class="job-title">Data Scientist</h3>
-                            <h4 class="company-name">Definitive Healthcare</h4>
-                            <p class="job-duration">Jul 2023 - Jul 2024</p>
-                        </div>
-                    </div>
-                    <ul class="job-responsibilities">
-                        <li>Developed a patient predictive model for a rare disease orphan drug client, resulting in 50% diagnosis among highly predicted patients within six months, projecting a 60% market share increase</li>
-                        <li>Designed a multimodal predictive model by integrating image-based features with structured patient attributes using TensorFlow CNNs, expanding predictive accuracy for a new disease area</li>
-                        <li>Parameterized and formalized the modeling methodology into an adaptive framework, enabling scalability across disease areas and serving as the basis for successful pitches that secured additional client projects</li>
-                    </ul>
-                </div>
-                
-                <!-- Experience Card 3 -->
-                <div class="experience-card" data-aos="fade-up" data-aos-delay="600" onclick="openJobModal('job3')">
-                    <div class="card-header">
-                        <div class="company-icon company-logo">
-                            <img src="attached_assets/Definitive Healthcare Logo_1755871172336.png" alt="Definitive Healthcare" />
-                        </div>
-                        <div class="job-info">
-                            <h3 class="job-title">Data Science Analyst</h3>
-                            <h4 class="company-name">Definitive Healthcare</h4>
-                            <p class="job-duration">Jul 2022 - Jun 2023</p>
-                        </div>
-                    </div>
-                    <ul class="job-responsibilities">
-                        <li>Designed a physician segmentation strategy to optimize resource allocation in marketing, achieving a projected 12% market share increase and 10% reduction in marketing costs</li>
-                        <li>Built and automated COVID-19 dashboards providing biweekly updates to stakeholders on COVID-19 US market</li>
-                        <li>Identified a region of interest and proposed a territory-specific plan that improved market visibility and sales performance within two months</li>
-                    </ul>
-                </div>
-                
-                <!-- Experience Card 4 -->
-                <div class="experience-card" data-aos="fade-up" data-aos-delay="800" onclick="openJobModal('job4')">
-                    <div class="card-header">
-                        <div class="company-icon company-logo">
-                            <img src="attached_assets/IBM Logo_1755871297851.png" alt="IBM" />
-                        </div>
-                        <div class="job-info">
-                            <h3 class="job-title">Business Process Analyst</h3>
-                            <h4 class="company-name">IBM</h4>
+                        <div>
+                            <h3 class="company-name">IBM</h3>
                             <p class="job-duration">Jun 2021 - Apr 2022</p>
                         </div>
-                    </div>
-                    <ul class="job-responsibilities">
-                        <li>Transformed a 6-month manual inventory reconciliation (product expiry) process into an automated enhancement, reducing manual intervention by 50%+</li>
-                        <li>Contributed to migration of 4.2B+ records from legacy SAP ECC systems to SAP S/4HANA, ensuring zero data loss and full audit traceability</li>
-                    </ul>
-                </div>
-                
-
+                    </header>
+                    <ol class="roles">
+                        <li class="role" onclick="openJobModal('job4')">
+                            <div class="role-heading">
+                                <h4 class="job-title">Business Process Analyst</h4>
+                                <p class="job-duration">Jun 2021 - Apr 2022</p>
+                            </div>
+                            <ul class="job-responsibilities">
+                                <li>Transformed a 6-month manual inventory reconciliation (product expiry) process into an automated enhancement, <strong>reducing manual intervention by 50%+</strong></li>
+                                <li>Contributed to migration of <strong>4.2B+ records</strong> from legacy SAP ECC systems to SAP S/4HANA, ensuring zero data loss and full audit traceability</li>
+                            </ul>
+                            <button type="button" class="role-more" aria-label="More about the Business Process Analyst role">More details</button>
+                        </li>
+                    </ol>
+                </article>
             </div>
         </div>
     </section>
@@ -219,8 +208,65 @@
             <div class="projects-grid">
                 <!-- Project Card 1 - HCP Influence Network -->
                 <div class="project-card" data-aos="fade-up" data-aos-delay="200" onclick="openProjectModal('project1')">
-
+                    <svg class="project-art" viewBox="0 0 360 170" aria-hidden="true" focusable="false">
+                        <path class="art-link strong" d="M92 88L196 60"/>
+                        <path class="art-link strong" d="M196 60L278 112"/>
+                        <path class="art-link" d="M92 88L139 87"/>
+                        <path class="art-link" d="M92 88L130 121"/>
+                        <path class="art-link" d="M92 88L98 130"/>
+                        <path class="art-link" d="M92 88L62 113"/>
+                        <path class="art-link" d="M92 88L53 91"/>
+                        <path class="art-link" d="M92 88L60 56"/>
+                        <path class="art-link" d="M92 88L101 44"/>
+                        <path class="art-link" d="M92 88L128 59"/>
+                        <path class="art-link" d="M196 60L233 54"/>
+                        <path class="art-link" d="M196 60L234 91"/>
+                        <path class="art-link" d="M196 60L206 107"/>
+                        <path class="art-link" d="M196 60L179 95"/>
+                        <path class="art-link" d="M196 60L152 72"/>
+                        <path class="art-link" d="M196 60L151 47"/>
+                        <path class="art-link" d="M196 60L178 25"/>
+                        <path class="art-link" d="M196 60L203 26"/>
+                        <path class="art-link" d="M196 60L233 37"/>
+                        <path class="art-link" d="M278 112L332 110"/>
+                        <path class="art-link" d="M278 112L312 133"/>
+                        <path class="art-link" d="M278 112L279 156"/>
+                        <path class="art-link" d="M278 112L246 143"/>
+                        <path class="art-link" d="M278 112L236 108"/>
+                        <path class="art-link" d="M278 112L249 90"/>
+                        <path class="art-link" d="M278 112L282 76"/>
+                        <path class="art-link" d="M278 112L307 90"/>
+                        <circle class="art-a" cx="139" cy="87" r="4"/>
+                        <circle class="art-a" cx="130" cy="121" r="3"/>
+                        <circle class="art-a" cx="98" cy="130" r="5"/>
+                        <circle class="art-a" cx="62" cy="113" r="4"/>
+                        <circle class="art-a" cx="53" cy="91" r="5"/>
+                        <circle class="art-a" cx="60" cy="56" r="4"/>
+                        <circle class="art-a" cx="101" cy="44" r="5"/>
+                        <circle class="art-a" cx="128" cy="59" r="5"/>
+                        <circle class="art-a" cx="92" cy="88" r="13"/>
+                        <circle class="art-b" cx="233" cy="54" r="3"/>
+                        <circle class="art-b" cx="234" cy="91" r="4"/>
+                        <circle class="art-b" cx="206" cy="107" r="5"/>
+                        <circle class="art-b" cx="179" cy="95" r="3"/>
+                        <circle class="art-b" cx="152" cy="72" r="4"/>
+                        <circle class="art-b" cx="151" cy="47" r="3"/>
+                        <circle class="art-b" cx="178" cy="25" r="3"/>
+                        <circle class="art-b" cx="203" cy="26" r="5"/>
+                        <circle class="art-b" cx="233" cy="37" r="4"/>
+                        <circle class="art-b" cx="196" cy="60" r="17"/>
+                        <circle class="art-c" cx="332" cy="110" r="5"/>
+                        <circle class="art-c" cx="312" cy="133" r="3"/>
+                        <circle class="art-c" cx="279" cy="156" r="4"/>
+                        <circle class="art-c" cx="246" cy="143" r="3"/>
+                        <circle class="art-c" cx="236" cy="108" r="3"/>
+                        <circle class="art-c" cx="249" cy="90" r="4"/>
+                        <circle class="art-c" cx="282" cy="76" r="3"/>
+                        <circle class="art-c" cx="307" cy="90" r="4"/>
+                        <circle class="art-c" cx="278" cy="112" r="12"/>
+                    </svg>
                     <div class="project-content">
+                        <p class="project-metric"><strong>Standard</strong> in every HCP targeting engagement</p>
                         <h3 class="project-title">HCP Influence Network</h3>
                         <p class="project-description">Network-based influence modeling using PageRank and community detection to capture HCP prescribing behavior through referral dynamics</p>
                         <div class="project-tech">
@@ -233,8 +279,25 @@
                 
                 <!-- Project Card 2 -->
                 <div class="project-card" data-aos="fade-up" data-aos-delay="400" onclick="openProjectModal('project2')">
-
+                    <svg class="project-art" viewBox="0 0 360 170" aria-hidden="true" focusable="false">
+                        <rect class="art-bubble" x="28" y="22" width="120" height="34" rx="9"/>
+                        <path class="art-text" d="M41 35h86M41 44h64"/>
+                        <path class="art-link" d="M148 39C186 39 186 39 214 39"/>
+                        <rect class="art-track" x="214" y="33" width="118" height="12" rx="6"/>
+                        <rect class="art-a" x="214" y="33" width="92" height="12" rx="6"/>
+                        <rect class="art-bubble" x="44" y="66" width="104" height="34" rx="9"/>
+                        <path class="art-text" d="M57 79h70M57 88h48"/>
+                        <path class="art-link" d="M148 83C186 83 186 83 214 83"/>
+                        <rect class="art-track" x="214" y="77" width="118" height="12" rx="6"/>
+                        <rect class="art-b" x="214" y="77" width="58" height="12" rx="6"/>
+                        <rect class="art-bubble" x="28" y="110" width="120" height="34" rx="9"/>
+                        <path class="art-text" d="M41 123h86M41 132h64"/>
+                        <path class="art-link" d="M148 127C186 127 186 127 214 127"/>
+                        <rect class="art-track" x="214" y="121" width="118" height="12" rx="6"/>
+                        <rect class="art-c" x="214" y="121" width="74" height="12" rx="6"/>
+                    </svg>
                     <div class="project-content">
+                        <p class="project-metric"><strong>25K+</strong> patient posts analysed</p>
                         <h3 class="project-title">GenAI-Powered Patient Voice Intelligence Engine</h3>
                         <p class="project-description">GenAI-driven pipeline processing 25K+ patient posts to extract structured sentiment, themes, and engagement drivers using LLM-assisted semantic understanding</p>
                         <div class="project-tech">
@@ -247,8 +310,84 @@
                 
                 <!-- Project Card 3 -->
                 <div class="project-card" data-aos="fade-up" data-aos-delay="600" onclick="openProjectModal('project3')">
-
+                    <svg class="project-art" viewBox="0 0 360 170" aria-hidden="true" focusable="false">
+                        <circle class="art-dim" cx="304" cy="62" r="3.5"/>
+                        <circle class="art-dim" cx="247" cy="144" r="3.5"/>
+                        <circle class="art-dim" cx="115" cy="47" r="3.5"/>
+                        <circle class="art-dim" cx="77" cy="115" r="3.5"/>
+                        <circle class="art-dim" cx="18" cy="83" r="3.5"/>
+                        <circle class="art-dim" cx="321" cy="91" r="3.5"/>
+                        <circle class="art-dim" cx="28" cy="67" r="3.5"/>
+                        <circle class="art-dim" cx="113" cy="114" r="3.5"/>
+                        <circle class="art-dim" cx="326" cy="39" r="3.5"/>
+                        <circle class="art-dim" cx="39" cy="51" r="3.5"/>
+                        <circle class="art-dim" cx="127" cy="127" r="3.5"/>
+                        <circle class="art-dim" cx="150" cy="16" r="3.5"/>
+                        <circle class="art-dim" cx="169" cy="112" r="3.5"/>
+                        <circle class="art-dim" cx="55" cy="33" r="3.5"/>
+                        <circle class="art-dim" cx="64" cy="67" r="3.5"/>
+                        <circle class="art-dim" cx="316" cy="76" r="3.5"/>
+                        <circle class="art-dim" cx="25" cy="108" r="3.5"/>
+                        <circle class="art-dim" cx="208" cy="130" r="3.5"/>
+                        <circle class="art-dim" cx="83" cy="137" r="3.5"/>
+                        <circle class="art-dim" cx="312" cy="48" r="3.5"/>
+                        <circle class="art-dim" cx="339" cy="53" r="3.5"/>
+                        <circle class="art-dim" cx="330" cy="77" r="3.5"/>
+                        <circle class="art-dim" cx="340" cy="155" r="3.5"/>
+                        <circle class="art-dim" cx="233" cy="26" r="3.5"/>
+                        <circle class="art-dim" cx="71" cy="41" r="3.5"/>
+                        <circle class="art-dim" cx="37" cy="145" r="3.5"/>
+                        <circle class="art-dim" cx="148" cy="75" r="3.5"/>
+                        <circle class="art-dim" cx="233" cy="139" r="3.5"/>
+                        <circle class="art-dim" cx="168" cy="147" r="3.5"/>
+                        <circle class="art-dim" cx="107" cy="31" r="3.5"/>
+                        <circle class="art-dim" cx="82" cy="72" r="3.5"/>
+                        <circle class="art-dim" cx="263" cy="32" r="3.5"/>
+                        <circle class="art-dim" cx="161" cy="68" r="3.5"/>
+                        <circle class="art-dim" cx="122" cy="18" r="3.5"/>
+                        <circle class="art-dim" cx="53" cy="82" r="3.5"/>
+                        <circle class="art-dim" cx="145" cy="29" r="3.5"/>
+                        <circle class="art-dim" cx="289" cy="47" r="3.5"/>
+                        <circle class="art-dim" cx="65" cy="106" r="3.5"/>
+                        <circle class="art-dim" cx="187" cy="147" r="3.5"/>
+                        <circle class="art-dim" cx="320" cy="22" r="3.5"/>
+                        <circle class="art-dim" cx="27" cy="135" r="3.5"/>
+                        <circle class="art-dim" cx="35" cy="19" r="3.5"/>
+                        <circle class="art-dim" cx="177" cy="95" r="3.5"/>
+                        <circle class="art-dim" cx="87" cy="32" r="3.5"/>
+                        <circle class="art-dim" cx="56" cy="129" r="3.5"/>
+                        <circle class="art-dim" cx="297" cy="108" r="3.5"/>
+                        <circle class="art-dim" cx="337" cy="111" r="3.5"/>
+                        <circle class="art-dim" cx="212" cy="17" r="3.5"/>
+                        <circle class="art-dim" cx="295" cy="35" r="3.5"/>
+                        <circle class="art-dim" cx="283" cy="145" r="3.5"/>
+                        <circle class="art-dim" cx="33" cy="93" r="3.5"/>
+                        <circle class="art-dim" cx="264" cy="19" r="3.5"/>
+                        <circle class="art-dim" cx="135" cy="42" r="3.5"/>
+                        <circle class="art-dim" cx="272" cy="138" r="3.5"/>
+                        <circle class="art-dim" cx="193" cy="127" r="3.5"/>
+                        <circle class="art-dim" cx="185" cy="117" r="3.5"/>
+                        <circle class="art-dim" cx="342" cy="124" r="3.5"/>
+                        <circle class="art-dim" cx="120" cy="68" r="3.5"/>
+                        <circle class="art-dim" cx="197" cy="24" r="3.5"/>
+                        <circle class="art-dim" cx="182" cy="33" r="3.5"/>
+                        <circle class="art-dim" cx="176" cy="18" r="3.5"/>
+                        <circle class="art-dim" cx="206" cy="33" r="3.5"/>
+                        <ellipse class="art-ring" cx="238" cy="78" rx="54" ry="42"/>
+                        <circle class="art-c" cx="221" cy="71" r="5"/>
+                        <circle class="art-c" cx="256" cy="78" r="5"/>
+                        <circle class="art-c" cx="256" cy="50" r="5"/>
+                        <circle class="art-c" cx="230" cy="90" r="5"/>
+                        <circle class="art-c" cx="274" cy="66" r="5"/>
+                        <circle class="art-c" cx="207" cy="98" r="5"/>
+                        <circle class="art-c" cx="245" cy="62" r="5"/>
+                        <circle class="art-c" cx="253" cy="104" r="5"/>
+                        <circle class="art-c" cx="239" cy="105" r="5"/>
+                        <circle class="art-c" cx="208" cy="61" r="5"/>
+                        <circle class="art-c" cx="229" cy="48" r="5"/>
+                    </svg>
                     <div class="project-content">
+                        <p class="project-metric"><strong>50%+</strong> of prioritized patients diagnosed</p>
                         <h3 class="project-title">Rare Disease Patient Identification – PROS</h3>
                         <p class="project-description">Dual-track ML approach combining supervised prediction with clustering to identify undiagnosed rare disease patients, achieving 50%+ diagnosis rate</p>
                         <div class="project-tech">
@@ -313,12 +452,12 @@
                         Analytical & Business
                     </h3>
                     <div class="tools-grid">
-                        <div class="tool-tag">Casual Inference</div>
+                        <div class="tool-tag">Causal Inference</div>
                         <div class="tool-tag">Attribution Modeling</div>
                         <div class="tool-tag">Segmentation & Persona Development</div>
                         <div class="tool-tag">Commercial & Behavioral Analytics</div>
                         <div class="tool-tag">Network Influence & Centrality</div>
-                        <div class="tool-tag">Experimental Experimentation</div>
+                        <div class="tool-tag">Experimental Design</div>
                         <div class="tool-tag">KPI Design & Performance</div>
                     </div>
                 </div>
@@ -408,7 +547,7 @@
                     <div class="activity-icon company-logo">
                         <img src="attached_assets/Unacademy Logo_1755871378047.jpeg" alt="Unacademy" />
                     </div>
-                    <h3 class="activity-title">Analytics Intern, Unacadamy</h3>
+                    <h3 class="activity-title">Analytics Intern, Unacademy</h3>
                     <p class="activity-summary">Proposed and implemented a demand-based scheduling model that improved traffic and satisfaction for students and teachers.</p>
                     <div class="activity-timeline">
                         <span class="activity-year">Oct 2019 - Dec 2019</span>
@@ -656,6 +795,6 @@
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     
     <!-- Custom JavaScript -->
-    <script src="script.js?v=1767027977"></script>
+    <script src="script.js?v=1766707200"></script>
 </body>
 </html>
