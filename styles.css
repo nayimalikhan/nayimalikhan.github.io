@@ -1815,6 +1815,10 @@ body {
         padding-left: var(--spacing-6);
     }
     
+    .role-heading {
+        flex-direction: column;
+    }
+    
     
     
     
